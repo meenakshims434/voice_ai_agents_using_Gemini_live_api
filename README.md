@@ -1,3 +1,74 @@
+# 🎙️ NovaVoice AI – Real-Time Voice Assistant
+
+## 👩‍💻 Developed by
+**Meenakshi MS**
+
+## 📌 Project Overview
+NovaVoice AI is a real-time AI voice assistant built using the Gemini Live API. It supports natural voice conversations and integrates with Google Calendar for scheduling.
+
+> **Note:** This project was completed as part of an AI workshop. I configured, ran, tested, and documented the project in my own development environment for learning purposes.
+
+---
+## ✨ Features
+
+- 🎙️ Real-time AI voice conversation
+- 🤖 Gemini Live API integration
+- 📅 Google Calendar scheduling
+- 🔐 Secure OAuth authentication
+- 🌐 Interactive web interface
+
+## 🛠️ Technologies Used
+
+- Python
+- HTML
+- JavaScript
+- Gemini Live API
+- Google Calendar API
+- Flask
+
+## 📂 Project Structure
+
+```
+voice_ai_agents_using_Gemini_live_api/
+│── api_server.py
+│── auth_server.py
+│── calendar_tool.py
+│── index.html
+│── requirements.txt
+│── README.md
+│── .gitignore
+```
+
+## 🚀 How to Run
+
+1. Clone the repository
+2. Create a virtual environment
+3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Start the API server
+
+```bash
+python api_server.py
+```
+
+5. Open the application in your browser.
+
+---
+
+⭐ If you found this project helpful, consider giving it a star!
+
+
+
+
+
+
+
+
+
 # 🎙️ NovaVoice AI — Production-Grade Gemini Live API Voice Agent Platform
 
 > Ultra-low latency, real-time conversational AI voice platform powered by Gemini Live API, FastAPI, WebSockets, and modular voice infrastructure.
